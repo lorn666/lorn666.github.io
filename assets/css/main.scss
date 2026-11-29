@@ -48,37 +48,61 @@
     flex-wrap: wrap;
     border-bottom: 1px #efefef solid;
     padding: 2em 0 2em 0;
-    
 
     .paper-box-image{
         justify-content: center;
         display: flex;
         width: 100%;
         order: 2;
-        img {
+        > div {
+            width: 100%;
             max-width: 400px;
+        }
+        img {
+            display: block;
+            width: 100%;
+            aspect-ratio: 16 / 10;
+            object-fit: contain;
+            background: #fff;
+            padding: 1.6em 0.5em 0.5em 0.5em;
             box-shadow: 3px 3px 6px #888;
-            object-fit: cover;
         }
     }
-    
+
     .paper-box-text{
         max-width: 100%;
         order: 1;
+        p {
+            margin-bottom: 0.5em;
+        }
+        .paper-title {
+            font-size: 1.15em;
+            font-weight: 600;
+            line-height: 1.35;
+        }
+        .paper-venue {
+            font-style: italic;
+            color: #555;
+        }
+        .paper-note {
+            font-size: 0.9em;
+            color: #555;
+        }
     }
-    
+
     @include breakpoint($medium) {
         .paper-box-image{
             justify-content: left;
-            min-width: 200px;
-            max-width: 40%;
+            flex: 0 0 38%;
+            max-width: 38%;
             order: 1;
         }
-        
+
         .paper-box-text{
             justify-content: left;
             padding-left: 2em;
-            max-width: 60%;
+            flex: 1 1 0;
+            max-width: 62%;
             order: 2;
         }
 
