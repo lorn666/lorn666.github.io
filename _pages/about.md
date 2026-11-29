@@ -43,7 +43,7 @@ and Self-Correction Pipeline in Mathematical Reasoning](https://lorn666.github.i
 # 📝 Papers
 
 <!-- RL Rollouts -->
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='images/rl_rollouts.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='images/rl_rollouts.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span style="font-size: 1.3em;"><a href="https://arxiv.org/abs/2611.33102">Reinforcement Learning Can Be Recovered From Its Own Rollouts</a></span>
