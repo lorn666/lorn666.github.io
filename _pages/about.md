@@ -23,7 +23,7 @@ Hi! I am a Master’s student in the <a href = "https://www.ml.cmu.edu/">Machine
 
 # 🔥 News
 
-- 2026.11: 🎉 Our new paper [Reinforcement Learning Can Be Recovered From Its Own Rollouts](https://arxiv.org/abs/2611.33102) is out! Check out the [project page](https://zanette-labs.github.io/rl-rollouts) and the [thread](https://x.com/Zanette_ai/status/2126394771774030291).
+- 2026.11: 🎉 Our new paper [Reinforcement Learning Can Be Recovered From Its Own Rollouts](https://arxiv.org/abs/2611.33102) is out! Check out the [project page](https://zanette-labs.github.io/rl-rollouts).
 
 - 2026.8: 🎉🎉 Our paper [A Survey on Hallucination in Video Understanding: Taxonomy, Causes, and Mitigation Techniques](https://openreview.net/forum?id=qbO71rVrIG) is accepted at TMLR! Click the [link](https://openreview.net/forum?id=qbO71rVrIG) to check out!
 
@@ -53,8 +53,6 @@ and Self-Correction Pipeline in Mathematical Reasoning](https://lorn666.github.i
 [**Project**](https://zanette-labs.github.io/rl-rollouts)
 |
 [**Paper**](https://arxiv.org/abs/2611.33102)
-|
-[**Thread**](https://x.com/Zanette_ai/status/2126394771774030291)
 
 Preprint
 
