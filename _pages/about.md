@@ -48,7 +48,9 @@ and Self-Correction Pipeline in Mathematical Reasoning](https://lorn666.github.i
 
 <span class='paper-venue'>Preprint, 2026</span>
 
-[**Project**](https://zanette-labs.github.io/rl-rollouts) | [**Paper**](https://arxiv.org/abs/2611.33102)
+[**Project**](https://zanette-labs.github.io/rl-rollouts)
+|
+[**Paper**](https://arxiv.org/abs/2611.33102)
 
 </div>
 </div>
@@ -63,7 +65,9 @@ and Self-Correction Pipeline in Mathematical Reasoning](https://lorn666.github.i
 
 <span class='paper-venue'>Transactions on Machine Learning Research (TMLR), 2026</span>
 
-[**Paper**](https://openreview.net/forum?id=qbO71rVrIG) | [**Code**](https://github.com/lorn666/video-understanding-hallucination-survey)
+[**Paper**](https://openreview.net/forum?id=qbO71rVrIG)
+|
+[**Code**](https://github.com/lorn666/video-understanding-hallucination-survey)
 
 </div>
 </div>
@@ -78,7 +82,15 @@ Pan Lu\*, **Jiayi Sheng**\*, Luna Lyu\*, Jikai Jin, Tony Xia, Alex Gu, James Zou
 
 <span class='paper-venue'>NeurIPS 2025 <span style="color: red;"><b>Spotlight (Top 3% of all submissions)</b></span></span>
 
-[**Project**](https://ineqmath.github.io/) | [**Paper**](https://arxiv.org/abs/2506.07927) | [**Code**](https://github.com/lupantech/ineqmath) | [**Dataset**](https://huggingface.co/datasets/AI4Math/IneqMath) | [**Leaderboard**](https://huggingface.co/spaces/AI4Math/IneqMath-Leaderboard)
+[**Project**](https://ineqmath.github.io/)
+|
+[**Paper**](https://arxiv.org/abs/2506.07927)
+|
+[**Code**](https://github.com/lupantech/ineqmath)
+|
+[**Dataset**](https://huggingface.co/datasets/AI4Math/IneqMath)
+|
+[**Leaderboard**](https://huggingface.co/spaces/AI4Math/IneqMath-Leaderboard)
 
 </div>
 </div>
