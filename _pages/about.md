@@ -23,6 +23,8 @@ Hi! I am a Master’s student in the <a href = "https://www.ml.cmu.edu/">Machine
 
 # 🔥 News
 
+- 2026.11: 🎉 Our new paper [Reinforcement Learning Can Be Recovered From Its Own Rollouts](https://arxiv.org/abs/2611.33102) is out! Check out the [project page](https://zanette-labs.github.io/rl-rollouts) and the [thread](https://x.com/Zanette_ai/status/2126394771774030291).
+
 - 2026.8: 🎉🎉 Our paper [A Survey on Hallucination in Video Understanding: Taxonomy, Causes, and Mitigation Techniques](https://openreview.net/forum?id=qbO71rVrIG) is accepted at TMLR! Click the [link](https://openreview.net/forum?id=qbO71rVrIG) to check out!
 
 - 2026.4: 🎉 Our paper [A Survey on Hallucination in Video Understanding: Taxonomy, Causes, and Mitigation Techniques](https://github.com/lorn666/video-understanding-hallucination-survey) is released now! 
@@ -39,6 +41,26 @@ and Self-Correction Pipeline in Mathematical Reasoning](https://lorn666.github.i
 
 
 # 📝 Papers
+
+<!-- RL Rollouts -->
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='images/rl_rollouts.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+<span style="font-size: 1.3em;"><a href="https://arxiv.org/abs/2611.33102">Reinforcement Learning Can Be Recovered From Its Own Rollouts</a></span>
+  
+**Jiayi Sheng**\*, Jingwen Gu\*, Guanning Zeng, Zhaoyi Zhou, Stefano Viel, Qianqian Wang, Fahim Tajwar, Andrea Zanette
+
+[**Project**](https://zanette-labs.github.io/rl-rollouts)
+|
+[**Paper**](https://arxiv.org/abs/2611.33102)
+|
+[**Thread**](https://x.com/Zanette_ai/status/2126394771774030291)
+
+Preprint
+
+
+</div>
+</div>
 
 <!-- Video Understanding Survey -->
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">TMLR</div><img src='images/video_hallucination.jpg' alt="sym" width="100%"></div></div>
